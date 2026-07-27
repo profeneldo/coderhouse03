@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* --- RESETEO Y ESTLOS BASES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #0b0f19;
+    color: #f3f4f6;
+    line-height: 1.6;
+
+}
+
+/* --- TYPOGRAPHY --- */
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: #9ca3af;
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: #f3f4f6;
+
+}
+
+/* barra de navegación */
+
+.navbar {
+    width: 100%;
+    background-color: #0b0f19cc;
+    border-bottom: 1px solid #ffffff1a;
+}
+
+
+
+
+
+/* --- estilo principal --- */
+
+.main-content {
+    max-width: 1200px;
+    margin: 120px auto 40px auto;
+    padding: 0 2rem;
+}
+
+
+/* --- seccion HERO  --- */
+
+
+
+
+
+/* --- seccion info  --- */
+
+.info-section {
+    margin: 2rem 0;
+}
+
+
+
+
+
+/* ---seccion tools --- */
+
+.tools-section {
+    margin: 5rem 0;
+}
+
+
+
+/* Estilos específicos para el formulario de contacto */
+
+
+
+
+/* --- BUTTONS --- */
+
+
+
+
+/* --- FOOTER --- */
+
+.footer {
+    background: #111827;
+    border-top: 1px solid #ffffff1a;
+    padding: 4rem 2rem 2rem 2rem;
+    margin-top: 6rem;
+}
+
+
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 3rem auto 0 auto;
+    padding-top: 2rem;
+    border-top: 1px solid #ffffff1a;
+    text-align: center;
+}
+
+/* --- seccion galeria-- */
